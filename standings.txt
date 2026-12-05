@@ -1,11 +1,11 @@
-snapshot|Fri, Dec 4, 2026, 6:32 PM CT
-prevsnapshot|Fri, Dec 4, 2026, 5:21 PM CT
-Emmett|1666|1690|24|4|Thu, Dec 10|24||1664|1690|0,5,10,9,17|2026-12-08|2
+snapshot|Fri, Dec 4, 2026, 7:13 PM CT
+prevsnapshot|Fri, Dec 4, 2026, 6:32 PM CT
+Emmett|1667|1690|23|4|Thu, Dec 10|23||1666|1690|0,5,10,9,18|2026-12-08|2
 Maxwell|963|1023|60|4|Thu, Dec 10|60||963|1023|0,4,2,9,24|2026-12-10|0
 Marcus|935|983|48|4|Thu, Dec 10|48||935|983|2,0,7,15,13|2026-12-10|0
-Adaline|1237|1319|78|4|Thu, Dec 10|78||1232|1319|0,7,13,15,96|2026-12-10|0
+Adaline|1243|1319|72|4|Thu, Dec 10|72||1237|1319|0,7,13,15,102|2026-12-10|0
 flag|2026-12-10|2026-12-10|
-subj|Emmett|English 7|470|460|458
+subj|Emmett|English 7|470|461|460
 subj|Emmett|Math 7|375|375|375
 subj|Emmett|Earth & Space Science|409|409|409
 subj|Emmett|World Culture & Geography|295|281|281
@@ -24,5 +24,5 @@ subj|Marcus|Art Foundations (K-2)|72|72|72
 subj|Adaline|Science|106|106|106
 subj|Adaline|Social Studies|140|140|140
 subj|Adaline|Math|339|339|339
-subj|Adaline|Language Arts: Reading Comprehension|249|219|214
+subj|Adaline|Language Arts: Reading Comprehension|249|225|219
 subj|Adaline|Language Arts: Writing|249|198|198
