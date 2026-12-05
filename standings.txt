@@ -1,26 +1,15 @@
 snapshot|Fri, Dec 4, 2026, 11:58 PM CT
 prevsnapshot|Fri, Dec 4, 2026, 11:43 PM CT
-Emmett|1690|1690|0|4|Thu, Dec 10|0||1690|1690|0,5,10,9,39|2026-12-04|4
 Maxwell|993|1023|30|4|Thu, Dec 10|30||993|1023|0,4,2,9,54|2026-12-09|1
-Marcus|983|983|0|4|Thu, Dec 10|0||983|983|2,0,7,15,50|2026-12-04|4
 Adaline|1301|1319|14|4|Thu, Dec 10|14||1296|1319|0,7,13,15,160|2026-12-07|3
 flag|2026-12-09|2026-12-10|2026-12-04T23:43:47-06:00
-subj|Emmett|English 7|470|470|470
-subj|Emmett|Math 7|375|375|375
-subj|Emmett|Earth & Space Science|409|409|409
-subj|Emmett|World Culture & Geography|295|295|295
-subj|Emmett|Learning Strategies|141|141|141
+finished|Emmett,Marcus
 subj|Maxwell|Language Arts|260|260|260
 subj|Maxwell|LA Extensions|104|104|104
 subj|Maxwell|Math|270|240|240
 subj|Maxwell|Science|117|117|117
 subj|Maxwell|Social Studies|200|200|200
 subj|Maxwell|Art Adventures (3-5)|72|72|72
-subj|Marcus|Language Arts|275|275|275
-subj|Marcus|Math|309|309|309
-subj|Marcus|Science|183|183|183
-subj|Marcus|Social Studies|130|130|130
-subj|Marcus|Art Foundations (K-2)|72|72|72
 subj|Adaline|Science|106|106|106
 subj|Adaline|Social Studies|140|140|140
 subj|Adaline|Math|339|339|339
