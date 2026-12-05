@@ -1,28 +1,28 @@
-snapshot|Fri, Dec 4, 2026, 9:10 PM CT
-prevsnapshot|Fri, Dec 4, 2026, 8:47 PM CT
-Emmett|1677|1690|13|4|Thu, Dec 10|13||1676|1690|0,5,10,9,28|2026-12-07|3
-Maxwell|971|1023|52|4|Thu, Dec 10|52||971|1023|0,4,2,9,32|2026-12-10|0
-Marcus|946|983|37|4|Thu, Dec 10|37||941|983|2,0,7,15,24|2026-12-10|0
-Adaline|1257|1319|58|4|Thu, Dec 10|58||1255|1319|0,7,13,15,116|2026-12-10|0
+snapshot|Fri, Dec 4, 2026, 9:31 PM CT
+prevsnapshot|Fri, Dec 4, 2026, 9:10 PM CT
+Emmett|1679|1690|11|4|Thu, Dec 10|11||1677|1690|0,5,10,9,30|2026-12-07|3
+Maxwell|972|1023|51|4|Thu, Dec 10|51||971|1023|0,4,2,9,33|2026-12-10|0
+Marcus|950|983|33|4|Thu, Dec 10|33||946|983|2,0,7,15,28|2026-12-09|1
+Adaline|1263|1319|52|4|Thu, Dec 10|52||1257|1319|0,7,13,15,122|2026-12-10|0
 flag|2026-12-10|2026-12-10|
 subj|Emmett|English 7|470|462|462
 subj|Emmett|Math 7|375|375|375
 subj|Emmett|Earth & Space Science|409|409|409
-subj|Emmett|World Culture & Geography|295|290|289
+subj|Emmett|World Culture & Geography|295|292|290
 subj|Emmett|Learning Strategies|141|141|141
 subj|Maxwell|Language Arts|260|249|249
 subj|Maxwell|LA Extensions|104|101|101
-subj|Maxwell|Math|270|232|232
+subj|Maxwell|Math|270|233|232
 subj|Maxwell|Science|117|117|117
 subj|Maxwell|Social Studies|200|200|200
 subj|Maxwell|Art Adventures (3-5)|72|72|72
-subj|Marcus|Language Arts|275|256|255
-subj|Marcus|Math|309|291|287
+subj|Marcus|Language Arts|275|256|256
+subj|Marcus|Math|309|295|291
 subj|Marcus|Science|183|183|183
 subj|Marcus|Social Studies|130|130|130
 subj|Marcus|Art Foundations (K-2)|72|72|72
 subj|Adaline|Science|106|106|106
 subj|Adaline|Social Studies|140|140|140
 subj|Adaline|Math|339|339|339
-subj|Adaline|Language Arts: Reading Comprehension|249|239|237
+subj|Adaline|Language Arts: Reading Comprehension|249|245|239
 subj|Adaline|Language Arts: Writing|249|198|198
