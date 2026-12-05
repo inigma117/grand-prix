@@ -265,14 +265,12 @@ body.party .kerb{background:repeating-linear-gradient(90deg,var(--flag) 0 24px,#
 <script>
 // Car look for each driver. Standings numbers come from standings.txt (updated hourly); the values here are the fallback.
 const KIDS = [
-  {name:"Emmett",  grade:"7th grade", num:7, target:13, c:{body:"#2f7bff", wing:"#1a4fb8", line:"#0b2a66", stripe:"#ffffff"}},
   {name:"Maxwell", grade:"5th grade", num:5, target:14, c:{body:"#23b14d", wing:"#15773a", line:"#0b3d1d", stripe:"#ffffff"}},
   {name:"Marcus",  grade:"2nd grade", num:2, target:12, c:{body:"#101114", wing:"#2b2d33", line:"#e9e6dc", stripe:"#ffffff"}, dark:true, trail:"#08090b", trailO:.75},
   {name:"Adaline", grade:"3rd grade", num:3, target:17, ride:"pegasus", rideLabel:"Pegasus", c:{body:"#ff5fa8", wing:"#d63b86", line:"#7a1b4b", stripe:"#ffffff", mane:"#c9a7ff"}}
 ];
 const FALLBACK = `snapshot|Tue, Nov 10, 2026, 6:46 PM CT
 prevsnapshot|Tue, Nov 10, 2026, 6:39 PM CT
-Emmett|1564|1690|125|10|Thu, Dec 3|0||1564|1690|11,20|2026-12-03|0
 Maxwell|800|1023|196|14|Thu, Dec 10|2||800|1023|9,5|2026-12-10|0
 Marcus|816|983|167|14|Thu, Dec 10|0||816|983|10,25|2026-12-10|0
 Adaline|994|1231|232|14|Thu, Dec 10|3||994|1231|17,28|2026-12-10|0
@@ -389,7 +387,7 @@ let trophyCheered = false;
 function renderTrophyBanner(data){
   const el = document.getElementById("trophyBanner"); if (!el) return;
   const wins = [];
-  for (const [kid, list] of Object.entries(data.subjects || {})) for (const x of list) if (x.done >= x.total && x.prev < x.total) wins.push(`${kid} finished ${shortSubj(x.name)}`);
+  for (const [kid, list] of Object.entries(data.subjects || {})) if (KIDS.some(k => k.name === kid)) for (const x of list) if (x.done >= x.total && x.prev < x.total) wins.push(`${kid} finished ${shortSubj(x.name)}`);
   if (!wins.length) { el.hidden = true; return; }
   el.textContent = "🏆 " + wins.join(" · ") + " for the year!";
   el.hidden = false;
