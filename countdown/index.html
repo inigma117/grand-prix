@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suspension Countdown</title>
+<meta name="claude:search" content="A bare countdown clock ticking down to 03:06 on 23 December 2026. Four large tabular numbers for days, hours, minutes and seconds, centred on a plain dark field with the seconds picked out in gold, and nothing else on the page. When the time runs out it reads Time served. Like a launch timer or a release-day countdown.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f2ee; --ink:#15181d; --ink-3:#8a929c; --accent:#8a6a1f;
+  --good:#2f6b4a;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1115; --ink:#eef1f4; --ink-3:#6f7883; --accent:#d8b45c;
+    --good:#7fc39b; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1115; --ink:#eef1f4; --ink-3:#6f7883; --accent:#d8b45c;
+  --good:#7fc39b; color-scheme:dark;
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Space Grotesk",ui-monospace,SFMono-Regular,Menlo,monospace;
+  min-height:100vh;display:flex;align-items:center;justify-content:center;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:calc(24px + env(safe-area-inset-top,0px)) calc(24px + env(safe-area-inset-bottom,0px));
+  overflow-x:hidden;
+}
+.grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:clamp(4px,2vw,22px);width:100%;max-width:760px;min-width:0;
+}
+.unit{text-align:center;min-width:0}
+.num{
+  font-weight:700;font-size:clamp(42px,15vw,104px);line-height:1;
+  font-variant-numeric:tabular-nums;letter-spacing:-.04em;
+}
+.num.sec{color:var(--accent)}
+.lab{
+  font-size:clamp(9px,2vw,12px);letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-3);font-weight:500;margin-top:clamp(8px,2vw,14px);
+}
+.done{display:none;text-align:center;font-weight:700;font-size:clamp(34px,9vw,68px);color:var(--good);letter-spacing:-.03em}
+body.over .grid{display:none}
+body.over .done{display:block}
+</style>
+</head>
+<body>
+
+<div class="grid" id="grid">
+  <div class="unit"><div class="num" id="d">--</div><div class="lab">Days</div></div>
+  <div class="unit"><div class="num" id="h">--</div><div class="lab">Hours</div></div>
+  <div class="unit"><div class="num" id="m">--</div><div class="lab">Minutes</div></div>
+  <div class="unit"><div class="num sec" id="s">--</div><div class="lab">Seconds</div></div>
+</div>
+<div class="done">Time served.</div>
+
+<script>
+(function(){
+  // Lift time read off the account as 03:06 on 23 December.
+  // Assumed Central (UTC-6) — if that display was UTC, change -06:00 to Z.
+  var TARGET = new Date('2026-12-23T03:06:00-06:00').getTime();
+  var d=document.getElementById('d'), h=document.getElementById('h'),
+      m=document.getElementById('m'), s=document.getElementById('s');
+  function pad(n){ return n < 10 ? '0' + n : String(n); }
+  function tick(){
+    var left = TARGET - Date.now();
+    if (left <= 0){ document.body.classList.add('over'); return; }
+    var sec = Math.floor(left / 1000);
+    d.textContent = Math.floor(sec / 86400);
+    h.textContent = pad(Math.floor(sec / 3600) % 24);
+    m.textContent = pad(Math.floor(sec / 60) % 60);
+    s.textContent = pad(sec % 60);
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+
+</body>
+</html>
